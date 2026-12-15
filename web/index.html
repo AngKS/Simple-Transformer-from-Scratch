@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Position waves · Kah Shin</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><strong>◆ &nbsp; KAH SHIN</strong><a href="https://github.com/AngKS/Simple-Transformer-from-Scratch">View source ↗</a></header>
+<main><div class="tag">Transformers / 04</div><h1>Position waves</h1><p>How does a transformer tell the first token from the fifth? Move the slider to inspect a 16-dimensional sinusoidal position vector.</p>
+<section><div class="row"><label for="pos">Token position</label><output id="value"></output></div>
+<input id="pos" type="range" min="0" max="127" value="12">
+<div id="map" aria-label="Position vectors"></div>
+<div class="row"><small>−1 · Coral</small><small>0 · Charcoal</small><small>+1 · Lavender</small></div>
+<p>Each row is a position. The outlined row is selected. Pairs of columns use sine and cosine at the same frequency. Frequencies decrease from left to right.</p>
+<output id="vector"></output></section></main>
+<footer>AngKS / Simple-Transformer-from-Scratch &nbsp; · &nbsp; Runs locally in your browser</footer>
+
+<script src="app.js"></script></body></html>
